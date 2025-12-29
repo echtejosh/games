@@ -1,0 +1,37 @@
+{
+  "hash": "30fd8ea5",
+  "configHash": "37a1184a",
+  "lockfileHash": "09b5561b",
+  "browserHash": "578a5f49",
+  "optimized": {
+    "react/jsx-dev-runtime": {
+      "src": "../../node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "6ad52870",
+      "needsInterop": true
+    },
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "bd16c4ab",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "1452cf2c",
+      "needsInterop": true
+    },
+    "iconoir-react": {
+      "src": "../../node_modules/iconoir-react/dist/esm/index.mjs",
+      "file": "iconoir-react.js",
+      "fileHash": "f511eeab",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-R4VOGKSS": {
+      "file": "chunk-R4VOGKSS.js"
+    }
+  }
+}
